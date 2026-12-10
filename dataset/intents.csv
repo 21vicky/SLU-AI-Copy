@@ -1,0 +1,218 @@
+text,intent
+Wake me up at 6 AM,set_alarm
+Set an alarm for 7 tomorrow,set_alarm
+Please wake me at 5:30,set_alarm
+Create an alarm for 8 in the morning,set_alarm
+Cancel my alarm,set_alarm
+Remind me to call mom,create_reminder
+Set a reminder for my meeting,create_reminder
+Remind me to drink water at 4 PM,create_reminder
+Create a reminder to pay my bills,create_reminder
+Delete my reminder,create_reminder
+What's the weather today,get_weather
+Will it rain tomorrow,get_weather
+Tell me the temperature in Chennai,get_weather
+Is it sunny outside,get_weather
+Weather forecast for Bangalore,get_weather
+Play some music,play_music
+Play my favourite song,play_music
+Play relaxing music,play_music
+Stop the music,play_music
+Play AR Rahman songs,play_music
+Open Chrome,open_application
+Launch Notepad,open_application
+Open Visual Studio Code,open_application
+Start Calculator,open_application
+Close Chrome,open_application
+Search for Python tutorials,search_web
+Find machine learning courses online,search_web
+Search the web for AI news,search_web
+Look up React interview questions,search_web
+Find information about SQL,search_web
+What time is it,get_time
+Tell me the current time,get_time
+What is today's date,get_time
+Show me the time in London,get_time
+Tell me the day today,get_time
+Hello,greeting
+Hi there,greeting
+Good morning,greeting
+Hey assistant,greeting
+How are you,greeting
+Set an alarm for 6:30 AM,set_alarm
+Wake me up at 9 tomorrow morning,set_alarm
+I need an alarm at 5 PM,set_alarm
+Set my wake up time to 7,set_alarm
+Create an alarm for Monday at 6,set_alarm
+Alarm me in 30 minutes,set_alarm
+Set an alarm for tonight,set_alarm
+Wake me at half past six,set_alarm
+I want to wake up at 8 AM,set_alarm
+Add a new alarm for 10,set_alarm
+Set an alarm for 4:45 tomorrow,set_alarm
+Please schedule my morning alarm,set_alarm
+Remove the 7 AM alarm,set_alarm
+Turn off my alarm,set_alarm
+Delete the alarm for tomorrow,set_alarm
+Set a daily alarm at 6 AM,set_alarm
+Create a repeating alarm for weekdays,set_alarm
+Change my alarm to 7:30,set_alarm
+I want an alarm after one hour,set_alarm
+Disable all alarms,set_alarm
+Remind me to attend the interview,create_reminder
+I have to submit my assignment tomorrow,create_reminder
+Create a reminder for my doctor's appointment,create_reminder
+Remind me to buy groceries,create_reminder
+Set a reminder to finish my project,create_reminder
+Remind me about the team meeting at 3 PM,create_reminder
+Don't let me forget to pay rent,create_reminder
+Add a reminder for my exam,create_reminder
+Remind me to send an email,create_reminder
+Create a reminder for Sunday,create_reminder
+Remind me to exercise every morning,create_reminder
+I need to remember my job interview,create_reminder
+Schedule a reminder to study Python,create_reminder
+Remind me to charge my laptop,create_reminder
+Set a reminder for my birthday,create_reminder
+Delete my meeting reminder,create_reminder
+Remove the grocery reminder,create_reminder
+Remind me to drink water every two hours,create_reminder
+Add a reminder to call my friend tonight,create_reminder
+Notify me to complete the report,create_reminder
+How is the weather outside,get_weather
+Give me today's weather report,get_weather
+Is it going to rain in Chennai,get_weather
+What's the forecast for tomorrow,get_weather
+Will the temperature increase today,get_weather
+Is there a chance of thunderstorms,get_weather
+Tell me the weather in Mumbai,get_weather
+How hot will it be tomorrow,get_weather
+Do I need an umbrella today,get_weather
+Is it cloudy outside,get_weather
+Show the weekly weather forecast,get_weather
+What's the temperature right now,get_weather
+Will it rain this evening,get_weather
+Is the weather cold today,get_weather
+Give me the forecast for Delhi,get_weather
+How windy is it outside,get_weather
+Is there heavy rain expected tomorrow,get_weather
+Tell me the weather conditions,get_weather
+Will it be sunny this weekend,get_weather
+What's the humidity level today,get_weather
+Start playing music,play_music
+Play some Tamil songs,play_music
+Play a motivational playlist,play_music
+Play the latest hits,play_music
+I want to listen to classical music,play_music
+Play my workout playlist,play_music
+Put on some relaxing songs,play_music
+Play music by Anirudh,play_music
+Play the next track,play_music
+Skip this song,play_music
+Pause the music,play_music
+Resume the song,play_music
+Play some English songs,play_music
+Play romantic songs,play_music
+Play instrumental music,play_music
+Shuffle my playlist,play_music
+Play music for studying,play_music
+Turn the volume down,play_music
+Play my favourite playlist,play_music
+Stop playing songs,play_music
+Open Microsoft Word,open_application
+Launch Google Chrome,open_application
+Start the Paint application,open_application
+Open my browser,open_application
+Launch Visual Studio,open_application
+Start the command prompt,open_application
+Open File Explorer,open_application
+Run Calculator on my computer,open_application
+Launch Spotify,open_application
+Open the settings application,open_application
+Start PowerShell,open_application
+Open my downloads folder,open_application
+Launch Microsoft Excel,open_application
+Close Notepad,open_application
+Exit the browser,open_application
+Start the terminal,open_application
+Open Task Manager,open_application
+Launch the camera application,open_application
+Open VS Code for coding,open_application
+Close Calculator,open_application
+Search Google for job openings,search_web
+Find Python projects for beginners,search_web
+Look up the latest technology news,search_web
+Search for data analyst interview questions,search_web
+Find tutorials on machine learning,search_web
+Search online for web development courses,search_web
+Look up the meaning of artificial intelligence,search_web
+Find the official Python website,search_web
+Search for React.js documentation,search_web
+Find information about cloud computing,search_web
+Look for free programming courses,search_web
+Search for today's headlines,search_web
+Find SQL practice questions,search_web
+Look up how neural networks work,search_web
+Search for software developer jobs in India,search_web
+Find a tutorial for Git and GitHub,search_web
+Look up the best AI tools,search_web
+Search for JavaScript learning resources,search_web
+Find information about cybersecurity,search_web
+Look for online coding competitions,search_web
+Can you tell me the time,get_time
+What's the current date,get_time
+Give me the current time and date,get_time
+What day of the week is it,get_time
+Tell me today's day,get_time
+What time is it in India,get_time
+Show the current time in New York,get_time
+What is the date tomorrow,get_time
+Can I know the time now,get_time
+Tell me the month and year,get_time
+What's the time right now,get_time
+Is today Monday,get_time
+Which day is tomorrow,get_time
+What year is it,get_time
+Display today's date,get_time
+Tell me the current time in London,get_time
+What's today's date and weekday,get_time
+Check the time in Tokyo,get_time
+What is the current month,get_time
+Give me the date today,get_time
+Hey there,greeting
+Good afternoon,greeting
+Good evening,greeting
+Hello assistant,greeting
+Hi assistant,greeting
+"Hey, how is it going",greeting
+Nice to meet you,greeting
+How are things,greeting
+What's up,greeting
+Greetings,greeting
+"Hi, good morning",greeting
+Hello there,greeting
+Are you available,greeting
+"Hey, nice to see you",greeting
+Good day,greeting
+How are you doing today,greeting
+"Hi, how are things going",greeting
+It's nice to talk to you,greeting
+Hey buddy,greeting
+"Hello, are you there",greeting
+Set my wake up time to 7 AM,set_alarm
+Create an alarm for Monday at 6 AM,set_alarm
+Add a new alarm for 10 AM,set_alarm
+Schedule my morning alarm,set_alarm
+Change my alarm to 7:30 AM,set_alarm
+Set an alarm for 8 PM,set_alarm
+Wake me up at 5:30 tomorrow,set_alarm
+Remind me to submit my assignment tomorrow,create_reminder
+Create a reminder for my appointment,create_reminder
+Add a reminder to pay rent,create_reminder
+Remind me to call my friend tonight,create_reminder
+Notify me to complete the report by 5 PM,create_reminder
+Start Tamil music,play_music
+Look up artificial intelligence,search_web
+Search for React documentation,search_web
+What's the current time,get_time
+Give me the current time,get_time
