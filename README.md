@@ -12,6 +12,10 @@ SLU-AI is a lightweight Natural Language Understanding system that analyzes user
 - **Interface:** Streamlit
 - **Language:** Python
 
+## 📸 Application Screenshot
+
+![SLU-AI Dashboard](assets/slu-dashboard.png)
+
 ## ✨ Features
 
 - Predicts the intent behind natural language commands.
